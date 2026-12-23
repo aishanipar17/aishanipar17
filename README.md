@@ -1,4 +1,4 @@
-# Hi, I'm Aishani Parihar! 👋
+# Hi, I'm Aishani Parihar! 
 
 Computer Science 
 Purdue University  
