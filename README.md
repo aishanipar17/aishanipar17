@@ -1,16 +1,62 @@
-## Hi there 👋
+# Hi, I'm Aishani Parihar! 👋
 
-<!--
-**aishanipar17/aishanipar17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science 
+Purdue University  
+Class of 2030
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a Computer Science student at Purdue University. I'm interested in the
+intersection of software development, cybersecurity,
+and emerging technologies.
+
+I'm currently expanding my technical skills through
+hands-on projects, coursework, and independent learning.
+
+## Technical Skills
+
+### Programming & Scripting
+- JavaScript
+- SQL
+- Bash
+- HTML
+- CSS
+
+### Systems & Technologies
+- Linux
+- Raspberry Pi
+- Git & GitHub
+- Database Management
+- Systems Development
+
+## Areas of Interest
+
+- Software Engineering
+- Cybersecurity
+- Network Security
+- Digital Forensics
+- Security Automation
+- Artificial Intelligence
+- Data Analytics
+
+## Currently Learning
+
+- C Programming
+- Python
+- Data Structures & Algorithms
+- Network Security
+- Vulnerability Analysis
+
+## Projects
+
+Currently building projects in software development,
+cybersecurity, and security automation. Stay tuned!
+
+## Connect With Me
+
+- LinkedIn: [Aishani Parihar][(https://www.linkedin.com/in/aishani-parihar-b1238931b/)]
+
+---
+
+Always learning, building, and exploring new technologies.
+
