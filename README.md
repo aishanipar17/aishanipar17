@@ -1,10 +1,10 @@
-# Hi, I'm Aishani Parihar! 
+Hi, I'm Aishani Parihar! 
 
 Computer Science 
 Purdue University  
 Class of 2030
 
-## About Me
+About Me
 
 I'm a Computer Science student at Purdue University. I'm interested in the
 intersection of software development, cybersecurity,
@@ -13,23 +13,23 @@ and emerging technologies.
 I'm currently expanding my technical skills through
 hands-on projects, coursework, and independent learning.
 
-## Technical Skills
+Technical Skills
 
-### Programming & Scripting
+Programming & Scripting
 - JavaScript
 - SQL
 - Bash
 - HTML
 - CSS
 
-### Systems & Technologies
+Systems & Technologies
 - Linux
 - Raspberry Pi
 - Git & GitHub
 - Database Management
 - Systems Development
 
-## Areas of Interest
+Areas of Interest
 
 - Software Engineering
 - Cybersecurity
@@ -39,7 +39,7 @@ hands-on projects, coursework, and independent learning.
 - Artificial Intelligence
 - Data Analytics
 
-## Currently Learning
+Currently Learning
 
 - C Programming
 - Python
@@ -47,14 +47,14 @@ hands-on projects, coursework, and independent learning.
 - Network Security
 - Vulnerability Analysis
 
-## Projects
+Projects
 
 Currently building projects in software development,
 cybersecurity, and security automation. Stay tuned!
 
-## Connect With Me
+Connect With Me
 
-- LinkedIn: [Aishani Parihar][(https://www.linkedin.com/in/aishani-parihar-b1238931b/)]
+- LinkedIn: (https://www.linkedin.com/in/aishani-parihar-b1238931b
 
 ---
 
